@@ -1,6 +1,6 @@
 [package]
 name = "virtual-frame"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 authors = ["Adam Ezzat"]
 description = "Deterministic data pipeline toolkit for LLM training — bitmask-filtered virtual views, NFA regex, Kahan summation, full audit trail. Python bindings included."
