@@ -1,0 +1,22 @@
+[package]
+name = "virtual-frame"
+version = "0.1.0"
+edition = "2021"
+authors = ["Adam Ezzat"]
+description = "Deterministic data pipeline toolkit for LLM training — bitmask-filtered virtual views, NFA regex, Kahan summation, full audit trail. Python bindings included."
+license = "MIT"
+repository = "https://github.com/AdamEzzat1/virtual-frame"
+keywords = ["dataframe", "deterministic", "llm", "data-pipeline", "reproducibility"]
+readme = "README.md"
+categories = ["data-structures", "science", "text-processing"]
+
+[lib]
+name = "virtual_frame"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+pyo3 = { version = "0.22", features = ["extension-module"] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
